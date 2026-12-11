@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "machine": "zack@ringtail",
+  "root": "/Users/zack/dev/setup",
+  "inbox": "sidecar-inbox/zack/40c1eb423118",
+  "version": "2.1.2",
+  "status": "ok",
+  "updatedAt": "2026-12-11T23:54:06.938Z",
+  "lastSuccessAt": "2026-12-11T23:54:06.938Z",
+  "lastFailureAt": "2026-12-01T12:28:03.640Z",
+  "consecutiveFailures": 0
+}
