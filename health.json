@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "machine": "marten@marten",
+  "root": "/Users/marten/dev/setup",
+  "inbox": "sidecar-inbox/marten/b9061737c0a7",
+  "version": "2.1.3",
+  "status": "ok",
+  "updatedAt": "2027-01-02T06:21:39.192Z",
+  "lastSuccessAt": "2027-01-02T06:21:39.192Z",
+  "consecutiveFailures": 0
+}
